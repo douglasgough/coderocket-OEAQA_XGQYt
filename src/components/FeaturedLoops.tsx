@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Card, CardContent } from './ui/card'
 import { Button } from './ui/button'
 import { Play, Download, Heart } from 'lucide-react'
@@ -58,7 +59,11 @@ export default function FeaturedLoops() {
                     </Button>
                   </div>
                 </div>
-                <h3 className="font-semibold text-white mb-1">{loop.title}</h3>
+                <Link to={`/loop/${loop.id}`}>
+                  <h3 className="font-semibold text-white mb-1 hover:text-purple-400 transition-colors cursor-pointer">
+                    {loop.title}
+                  </h3>
+                </Link>
                 <p className="text-gray-400 text-sm mb-2">{loop.artist}</p>
                 <div className="flex justify-between items-center text-xs text-gray-500 mb-3">
                   <span>{loop.genre}</span>

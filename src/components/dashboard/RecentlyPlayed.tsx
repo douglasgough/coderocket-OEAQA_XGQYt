@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/card'
 import { Button } from '../ui/button'
 import { Play, Clock } from 'lucide-react'
@@ -45,7 +46,11 @@ export default function RecentlyPlayed() {
               className="w-12 h-12 rounded-lg object-cover"
             />
             <div className="flex-1 min-w-0">
-              <h3 className="font-medium text-white truncate">{loop.title}</h3>
+              <Link to={`/loop/${loop.id}`}>
+                <h3 className="font-medium text-white truncate hover:text-purple-400 transition-colors cursor-pointer">
+                  {loop.title}
+                </h3>
+              </Link>
               <p className="text-sm text-gray-400 truncate">{loop.artist} • {loop.genre}</p>
             </div>
             <div className="text-xs text-gray-500">{loop.playedAt}</div>

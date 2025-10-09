@@ -2,6 +2,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import LandingPage from './pages/LandingPage'
 import Dashboard from './pages/Dashboard'
 import Browse from './pages/Browse'
+import LoopDetail from './pages/LoopDetail'
 function App() {
   return (
     <Router>
@@ -10,6 +11,7 @@ function App() {
           <Route path="/" element={<LandingPage />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/browse" element={<Browse />} />
+          <Route path="/loop/:id" element={<LoopDetail />} />
         </Routes>
       </div>
     </Router>

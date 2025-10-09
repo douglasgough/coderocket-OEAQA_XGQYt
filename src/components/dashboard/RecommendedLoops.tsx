@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/card'
 import { Button } from '../ui/button'
 import { Play, Download, Heart, Sparkles } from 'lucide-react'
@@ -52,7 +53,11 @@ export default function RecommendedLoops() {
                   </Button>
                 </div>
               </div>
-              <h3 className="font-medium text-white text-sm mb-1 truncate">{loop.title}</h3>
+              <Link to={`/loop/${loop.id}`}>
+                <h3 className="font-medium text-white text-sm mb-1 truncate hover:text-purple-400 transition-colors cursor-pointer">
+                  {loop.title}
+                </h3>
+              </Link>
               <p className="text-xs text-gray-400 mb-2 truncate">{loop.artist}</p>
               <div className="flex justify-between items-center text-xs text-gray-500 mb-3">
                 <span>{loop.genre}</span>
