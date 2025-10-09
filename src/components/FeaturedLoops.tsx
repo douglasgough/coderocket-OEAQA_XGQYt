@@ -64,7 +64,11 @@ export default function FeaturedLoops() {
                     {loop.title}
                   </h3>
                 </Link>
-                <p className="text-gray-400 text-sm mb-2">{loop.artist}</p>
+                <Link to={`/artist/${loop.artist}`}>
+                  <p className="text-gray-400 text-sm mb-2 hover:text-purple-400 transition-colors cursor-pointer">
+                    {loop.artist}
+                  </p>
+                </Link>
                 <div className="flex justify-between items-center text-xs text-gray-500 mb-3">
                   <span>{loop.genre}</span>
                   <span>{loop.bpm} BPM</span>

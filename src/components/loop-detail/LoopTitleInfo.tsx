@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Card, CardContent } from '../ui/card'
 import { Badge } from '../ui/badge'
 import { Clock, Music, Heart, Play, Share2 } from 'lucide-react'
@@ -31,7 +32,11 @@ export default function LoopTitleInfo({ loop }: LoopTitleInfoProps) {
           <div className="flex-1 space-y-4">
             <div>
               <h1 className="text-4xl font-bold text-white mb-2">{loop.title}</h1>
-              <p className="text-xl text-purple-400 mb-4">by {loop.artist}</p>
+              <Link to={`/artist/${loop.artist}`}>
+                <p className="text-xl text-purple-400 mb-4 hover:text-purple-300 transition-colors cursor-pointer">
+                  by {loop.artist}
+                </p>
+              </Link>
               <p className="text-gray-300 leading-relaxed">{loop.description}</p>
             </div>
             <div className="flex flex-wrap gap-2">

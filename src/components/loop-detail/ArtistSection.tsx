@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/card'
 import { Button } from '../ui/button'
 import { Avatar, AvatarFallback, AvatarImage } from '../ui/avatar'
@@ -21,7 +22,11 @@ export default function ArtistSection({ artist }: ArtistSectionProps) {
             <AvatarFallback>{artist.slice(0, 2).toUpperCase()}</AvatarFallback>
           </Avatar>
           <div>
-            <h3 className="font-semibold text-white text-lg">{artist}</h3>
+            <Link to={`/artist/${artist}`}>
+              <h3 className="font-semibold text-white text-lg hover:text-purple-400 transition-colors cursor-pointer">
+                {artist}
+              </h3>
+            </Link>
             <p className="text-gray-400 text-sm">Electronic Music Producer</p>
           </div>
         </div>
@@ -48,10 +53,12 @@ export default function ArtistSection({ artist }: ArtistSectionProps) {
             <Heart className="mr-2 h-4 w-4" />
             Follow Artist
           </Button>
-          <Button variant="outline" className="w-full border-gray-600 text-gray-300 hover:bg-gray-800">
-            <Music className="mr-2 h-4 w-4" />
-            View All Loops
-          </Button>
+          <Link to={`/artist/${artist}`}>
+            <Button variant="outline" className="w-full border-gray-600 text-gray-300 hover:bg-gray-800">
+              <Music className="mr-2 h-4 w-4" />
+              View All Loops
+            </Button>
+          </Link>
           <Button variant="outline" className="w-full border-gray-600 text-gray-300 hover:bg-gray-800">
             <ExternalLink className="mr-2 h-4 w-4" />
             Artist Website

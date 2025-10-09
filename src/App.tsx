@@ -3,6 +3,7 @@ import LandingPage from './pages/LandingPage'
 import Dashboard from './pages/Dashboard'
 import Browse from './pages/Browse'
 import LoopDetail from './pages/LoopDetail'
+import ArtistProfile from './pages/ArtistProfile'
 function App() {
   return (
     <Router>
@@ -12,6 +13,7 @@ function App() {
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/browse" element={<Browse />} />
           <Route path="/loop/:id" element={<LoopDetail />} />
+          <Route path="/artist/:name" element={<ArtistProfile />} />
         </Routes>
       </div>
     </Router>
