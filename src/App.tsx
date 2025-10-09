@@ -5,6 +5,7 @@ import Browse from './pages/Browse'
 import LoopDetail from './pages/LoopDetail'
 import ArtistProfile from './pages/ArtistProfile'
 import ArtistDashboard from './pages/ArtistDashboard'
+import LoopUpload from './pages/LoopUpload'
 function App() {
   return (
     <Router>
@@ -16,6 +17,7 @@ function App() {
           <Route path="/loop/:id" element={<LoopDetail />} />
           <Route path="/artist/:name" element={<ArtistProfile />} />
           <Route path="/artist-dashboard" element={<ArtistDashboard />} />
+          <Route path="/upload" element={<LoopUpload />} />
         </Routes>
       </div>
     </Router>
