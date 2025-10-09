@@ -19,10 +19,12 @@ export default function HeroSection() {
           Break the boundaries of conventional music production.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
-          <Button size="lg" className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-lg px-8 py-3">
-            <Play className="mr-2 h-5 w-5" />
-            Start Creating
-          </Button>
+          <Link to="/signup">
+            <Button size="lg" className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-lg px-8 py-3">
+              <Play className="mr-2 h-5 w-5" />
+              Start Creating
+            </Button>
+          </Link>
           <Link to="/browse">
             <Button size="lg" variant="outline" className="border-gray-600 text-gray-300 hover:bg-gray-800 text-lg px-8 py-3">
               <Headphones className="mr-2 h-5 w-5" />
