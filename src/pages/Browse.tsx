@@ -1,6 +1,9 @@
 import BrowseHeader from '../components/browse/BrowseHeader'
-import SearchFilters from '../components/browse/SearchFilters'
+import CategoryTabs from '../components/browse/CategoryTabs'
+import FilterPanel from '../components/browse/FilterPanel'
 import LoopGrid from '../components/browse/LoopGrid'
+import FeaturedCollections from '../components/browse/FeaturedCollections'
+import TrendingLoops from '../components/browse/TrendingLoops'
 import Footer from '../components/Footer'
 export default function Browse() {
   return (
@@ -16,12 +19,15 @@ export default function Browse() {
               Explore thousands of premium loops from underground artists worldwide
             </p>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
+          <CategoryTabs />
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 mt-8">
             <div className="lg:col-span-1">
-              <SearchFilters />
+              <FilterPanel />
             </div>
-            <div className="lg:col-span-3">
+            <div className="lg:col-span-3 space-y-12">
               <LoopGrid />
+              <FeaturedCollections />
+              <TrendingLoops />
             </div>
           </div>
         </div>
