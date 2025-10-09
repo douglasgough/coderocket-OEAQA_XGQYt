@@ -44,12 +44,16 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="font-semibold text-white mb-4">Company</h3>
+            <h3 className="font-semibold text-white mb-4">Artists</h3>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white transition-colors">About</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Careers</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Privacy Policy</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Terms of Service</a></li>
+              <li>
+                <Link to="/artist-dashboard" className="hover:text-white transition-colors">
+                  Artist Login
+                </Link>
+              </li>
+              <li><a href="#" className="hover:text-white transition-colors">Become an Artist</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">Artist Resources</a></li>
+              <li><a href="#" className="hover:text-white transition-colors">Royalty Info</a></li>
             </ul>
           </div>
         </div>
