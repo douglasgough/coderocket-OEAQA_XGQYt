@@ -2,13 +2,13 @@ import { Card, CardContent, CardHeader, CardTitle } from '../ui/card'
 import { Button } from '../ui/button'
 import { Switch } from '../ui/switch'
 import { Label } from '../ui/label'
-import { Play, Waveform, Image, RefreshCw } from 'lucide-react'
+import { Play, BarChart3, Image, RefreshCw } from 'lucide-react'
 export default function PreviewGeneration() {
   return (
     <Card className="bg-gray-900/50 border-gray-700">
       <CardHeader>
         <CardTitle className="flex items-center text-white">
-          <Waveform className="mr-2 h-5 w-5 text-orange-400" />
+          <BarChart3 className="mr-2 h-5 w-5 text-orange-400" />
           Preview Generation
         </CardTitle>
       </CardHeader>
@@ -82,7 +82,7 @@ export default function PreviewGeneration() {
         {/* Preview Quality */}
         <div className="p-4 bg-blue-900/20 border border-blue-700/50 rounded-lg">
           <div className="flex items-center space-x-2 mb-2">
-            <Waveform className="h-4 w-4 text-blue-400" />
+            <BarChart3 className="h-4 w-4 text-blue-400" />
             <span className="text-sm font-medium text-blue-300">Preview Quality</span>
           </div>
           <p className="text-sm text-blue-200">

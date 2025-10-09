@@ -24,10 +24,12 @@ export default function ArtistDashboardHeader() {
             <Link to="/browse" className="text-gray-300 hover:text-white font-medium">
               Browse
             </Link>
-            <Button variant="ghost" className="text-gray-300 hover:text-white">
-              <Upload className="mr-2 h-4 w-4" />
-              Upload
-            </Button>
+            <Link to="/upload">
+              <Button variant="ghost" className="text-gray-300 hover:text-white">
+                <Upload className="mr-2 h-4 w-4" />
+                Upload
+              </Button>
+            </Link>
             <Button variant="ghost" className="text-gray-300 hover:text-white">
               <BarChart3 className="mr-2 h-4 w-4" />
               Analytics
