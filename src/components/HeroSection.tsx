@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Button } from './ui/button'
 import { Play, Headphones } from 'lucide-react'
 export default function HeroSection() {
@@ -22,10 +23,12 @@ export default function HeroSection() {
             <Play className="mr-2 h-5 w-5" />
             Start Creating
           </Button>
-          <Button size="lg" variant="outline" className="border-gray-600 text-gray-300 hover:bg-gray-800 text-lg px-8 py-3">
-            <Headphones className="mr-2 h-5 w-5" />
-            Browse Library
-          </Button>
+          <Link to="/browse">
+            <Button size="lg" variant="outline" className="border-gray-600 text-gray-300 hover:bg-gray-800 text-lg px-8 py-3">
+              <Headphones className="mr-2 h-5 w-5" />
+              Browse Library
+            </Button>
+          </Link>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
           <div className="text-center">

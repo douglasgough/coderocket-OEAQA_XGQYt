@@ -11,6 +11,11 @@ export default function Header() {
             Outsider Loops
           </span>
         </Link>
+        <nav className="hidden md:flex items-center space-x-6">
+          <Link to="/browse" className="text-gray-300 hover:text-white font-medium">
+            Browse
+          </Link>
+        </nav>
         <div className="flex items-center space-x-4">
           <Link to="/dashboard">
             <Button variant="ghost" className="text-gray-300 hover:text-white">

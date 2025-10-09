@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { Music, Twitter, Instagram, Youtube } from 'lucide-react'
 export default function Footer() {
   return (
@@ -23,7 +24,11 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold text-white mb-4">Library</h3>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white transition-colors">Browse Loops</a></li>
+              <li>
+                <Link to="/browse" className="hover:text-white transition-colors">
+                  Browse Loops
+                </Link>
+              </li>
               <li><a href="#" className="hover:text-white transition-colors">New Releases</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Top Charts</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Genres</a></li>
