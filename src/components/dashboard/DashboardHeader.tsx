@@ -17,6 +17,14 @@ export default function DashboardHeader() {
               Outsider Loops
             </span>
           </Link>
+          <nav className="hidden md:flex items-center space-x-6">
+            <Link to="/browse" className="text-gray-300 hover:text-white font-medium">
+              Browse
+            </Link>
+            <Link to="/dashboard" className="text-purple-400 hover:text-purple-300 font-medium">
+              Dashboard
+            </Link>
+          </nav>
           <div className="flex-1 max-w-md mx-4">
             <div className="relative">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-gray-400" />
