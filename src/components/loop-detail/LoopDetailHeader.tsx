@@ -67,7 +67,7 @@ export default function LoopDetailHeader() {
                   <Settings className="mr-2 h-4 w-4" />
                   Settings
                 </DropdownMenuItem>
-                <Link to="/">
+                <Link to="/login">
                   <DropdownMenuItem className="text-gray-300 hover:bg-gray-700">
                     <LogOut className="mr-2 h-4 w-4" />
                     Log out

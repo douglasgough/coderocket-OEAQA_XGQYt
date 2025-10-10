@@ -12,9 +12,11 @@ export default function Header() {
           </span>
         </div>
         <div className="flex items-center space-x-4">
-          <Button variant="ghost" className="text-gray-300 hover:text-white">
-            Login
-          </Button>
+          <Link to="/login">
+            <Button variant="ghost" className="text-gray-300 hover:text-white">
+              Login
+            </Button>
+          </Link>
           <Link to="/signup">
             <Button className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700">
               Register
