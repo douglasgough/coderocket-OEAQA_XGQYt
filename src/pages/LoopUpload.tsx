@@ -19,8 +19,8 @@ export default function LoopUpload() {
             </p>
           </div>
           <DragDropUpload />
-          <UploadProgress />
-          <BatchControls />
+            {/*<UploadProgress />*/}
+            {/*<BatchControls />*/}
           <MetadataForm />
           <TaggingInterface />
           <PreviewGeneration />
